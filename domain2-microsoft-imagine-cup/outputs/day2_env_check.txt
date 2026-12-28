@@ -1,0 +1,7 @@
+﻿=== Domain 2 (Microsoft Imagine Cup) Setup Verification ===
+OS           : Windows-11-10.0.26300-SP0
+Python       : 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+Python Path  : C:\Users\harsh\AppData\Local\Programs\Python\Python313\python.exe
+Node.js      : v25.2.0
+Git          : git version 2.51.0.windows.2
+VS Code      : 1.151.1

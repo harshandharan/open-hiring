@@ -1,0 +1,16 @@
+﻿=== Domain 1 (NVIDIA) Environment Verification ===
+OS           : Windows-11-10.0.26300-SP0
+Architecture : AMD64
+Python       : 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+Executable   : C:\Users\harsh\AppData\Local\Programs\Python\Python313\python.exe
+Git          : git version 2.51.0.windows.2
+Jupyter      : NOT FOUND in PATH
+VS Code      : 1.151.1
+Node.js      : v25.2.0
+
+Data-Science Package Readiness (for Weeks 2-3):
+  - numpy       : Not installed yet (optional in Week 1)
+  - pandas      : Not installed yet (optional in Week 1)
+  - matplotlib  : Not installed yet (optional in Week 1)
+  - notebook    : Not installed yet (optional in Week 1)
+  - jupyterlab  : Not installed yet (optional in Week 1)

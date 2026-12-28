@@ -1,0 +1,34 @@
+"""Day 2: IDE, Runtime & Git Setup Verification (Microsoft Imagine Cup, Domain 2)."""
+
+from __future__ import annotations
+
+import platform
+import shutil
+import subprocess
+import sys
+
+
+def version_of(cmd: list[str]) -> str:
+    exe = shutil.which(cmd[0])
+    if not exe:
+        return "NOT FOUND in PATH"
+    try:
+        res = subprocess.run([exe, *cmd[1:]], capture_output=True, text=True, timeout=10, check=False)
+        lines = (res.stdout or res.stderr).strip().splitlines()
+        return lines[0] if lines else "Installed"
+    except Exception as exc:
+        return f"Error: {exc}"
+
+
+def main() -> None:
+    print("=== Domain 2 (Microsoft Imagine Cup) Setup Verification ===")
+    print(f"OS           : {platform.platform()}")
+    print(f"Python       : {sys.version.splitlines()[0]}")
+    print(f"Python Path  : {sys.executable}")
+    print(f"Node.js      : {version_of(['node', '--version'])}")
+    print(f"Git          : {version_of(['git', '--version'])}")
+    print(f"VS Code      : {version_of(['code', '--version'])}")
+
+
+if __name__ == "__main__":
+    main()

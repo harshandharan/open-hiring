@@ -1,0 +1,25 @@
+﻿=== Domain 3 (Day 4): Real Command-Line & File Navigation Practice Log ===
+
+PS> Get-Location
+C:\Users\harsh\.gemini\antigravity\scratch\bit-open-hiring-week1\domain3-samsung-solve-for-tomorrow
+
+PS> Get-ChildItem -Name
+.gitignore
+baseline_results.md
+day1_baseline_assessment.py
+day2_verify_env.py
+day3_variables_io.py
+day4_conditionals_loops.py
+domain3_bridge
+outputs
+README.md
+
+PS> Get-ChildItem -Path .\domain3_bridge -Name
+digital_safety_and_lab_rules.md
+hardware_os_file_basics.md
+project_log.md
+
+PS> Get-ChildItem -Path .\outputs | Select-Object Name, Length
+day2_env_check.txt                     449 bytes
+day3_variables_io_output.txt           782 bytes
+day4_conditionals_loops_output.txt    1266 bytes

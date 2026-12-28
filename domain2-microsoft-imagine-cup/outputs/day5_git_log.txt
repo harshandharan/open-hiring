@@ -1,0 +1,22 @@
+﻿=== Day 5: Local Git Repository Verification (domain2-microsoft-imagine-cup) ===
+
+PS> git branch
+* main
+
+PS> git log --oneline -n 5
+d43dc8a Complete Week 1 deliverables and baseline logs
+
+PS> git ls-files
+.gitignore
+README.md
+baseline_results.md
+day1_baseline_assessment.py
+day2_verify_env.py
+day3_variables_io.py
+day4_conditionals_loops.py
+outputs/day2_env_check.txt
+outputs/day3_variables_io_output.txt
+outputs/day4_conditionals_loops_output.txt
+
+PS> git status --short
+(clean working tree)

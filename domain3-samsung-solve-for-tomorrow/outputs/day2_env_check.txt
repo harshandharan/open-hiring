@@ -1,0 +1,8 @@
+﻿=== Samsung Solve for Tomorrow: Environment & System Baseline ===
+OS             : Windows-11-10.0.26300-SP0
+Architecture   : AMD64
+Logical CPUs   : 12
+Python         : 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+Git            : git version 2.51.0.windows.2
+VS Code        : 1.151.1
+Working Dir    : C:\Users\harsh\.gemini\antigravity\scratch\bit-open-hiring-week1\domain3-samsung-solve-for-tomorrow
