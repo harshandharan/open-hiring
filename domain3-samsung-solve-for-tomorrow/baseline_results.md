@@ -3,10 +3,10 @@
 - **Challenge:** Challenge 82 — Solve for Tomorrow / student programs
 - **Organizer:** Samsung
 - **Official Booklet Classification:** Domain 2 – Software Development & Cloud Technologies *(IMPORTANT: Confirm with your BIT faculty coordinator if a separate Domain 3 – Emerging Technologies challenge is required for your final submission.)*
-- **Student Name:** `[ENTER YOUR NAME]`
-- **Register Number:** `[ENTER YOUR REGISTER NUMBER]`
-- **Date Recorded:** `[YYYY-MM-DD]`
-- **GitHub Repository URL:** `[https://github.com/<your-username>/bit-week1-samsung-solve-for-tomorrow]`
+- **Student Name:** `Harshan.R`
+- **Register Number:** `7376251CS208`
+- **Date Recorded:** `28.12.2026`
+- **GitHub Repository URL:** https://github.com/harshandharan/open-hiring (`domain3-samsung-solve-for-tomorrow/`)
 
 ## 1. Day 1 — Baseline Assessment
 

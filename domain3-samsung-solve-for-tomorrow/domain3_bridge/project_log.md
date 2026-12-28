@@ -4,9 +4,9 @@
 
 ## Metadata
 
-- **Student Name:** `[ENTER YOUR NAME]`
-- **Register Number:** `[ENTER YOUR REGISTER NUMBER]`
-- **Reporting Week:** Week 1 (Days 1–5)
+- **Student Name:** `Harshan.R`
+- **Register Number:** `7376251CS208`
+- **Reporting Week:** Week 1 (21.12.2026 – 25.12.2026)
 - **Workspace:** `domain3-samsung-solve-for-tomorrow/`
 - **Approved Tools Used:** Python 3.13.3, Git 2.51.0, Visual Studio Code 1.151.1, Windows PowerShell
 

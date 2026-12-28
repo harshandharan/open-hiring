@@ -3,10 +3,10 @@
 - **Challenge:** Challenge 50 — Imagine Cup
 - **Organizer:** Microsoft
 - **Domain:** Domain 2 – Software Development & Cloud Technologies
-- **Student Name:** `[ENTER YOUR NAME]`
-- **Register Number:** `[ENTER YOUR REGISTER NUMBER]`
-- **Date Recorded:** `[YYYY-MM-DD]`
-- **GitHub Repository URL:** `[https://github.com/<your-username>/bit-week1-microsoft-imagine-cup]`
+- **Student Name:** `Harshan.R`
+- **Register Number:** `7376251CS208`
+- **Date Recorded:** `28.12.2026`
+- **GitHub Repository URL:** https://github.com/harshandharan/open-hiring (`domain2-microsoft-imagine-cup/`)
 
 ## 1. Day 1 — Baseline Assessment (Programming & Logic)
 

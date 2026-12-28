@@ -3,10 +3,10 @@
 - **Challenge:** Challenge 3 — AI / technology student programs
 - **Organizer:** NVIDIA
 - **Domain:** Domain 1 – AI & Data Intelligence
-- **Student Name:** `[ENTER YOUR NAME]`
-- **Register Number:** `[ENTER YOUR REGISTER NUMBER]`
-- **Date Recorded:** `[YYYY-MM-DD]`
-- **GitHub Repository URL:** `[https://github.com/<your-username>/bit-week1-nvidia-ai-data]`
+- **Student Name:** `Harshan.R`
+- **Register Number:** `7376251CS208`
+- **Date Recorded:** `28.12.2026`
+- **GitHub Repository URL:** https://github.com/harshandharan/open-hiring (`domain1-nvidia-ai-data/`)
 
 ## 1. Day 1 — Baseline Assessment (Python, Logic & Data Literacy)
 
